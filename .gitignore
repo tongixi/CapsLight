@@ -1,0 +1,7 @@
+.zig-cache/
+ziglang*/
+bin/
+*.zip
+*.exe
+*.obj
+*.pdb
